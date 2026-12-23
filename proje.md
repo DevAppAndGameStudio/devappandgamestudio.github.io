@@ -46,7 +46,7 @@ Kategoriler `oyun`, `uygulama`, `web` ve `yazilim` değerleridir. Görseller `uy
 
 ## Yönetim
 
-1. `/yonetim/` adresini aç.
+1. `/yonetim/` adresini doğrudan aç. Ana sayfada yönetim paneli bağlantısı yer almaz.
 2. Depo için Contents okuma/yazma izni olan bir GitHub erişim anahtarı gir.
 3. Proje alanlarını doldur ve kaydet. Düzenleme/silme de aynı panelden yapılabilir.
 4. GitHub Pages yayını yeni commit sonrasında otomatik güncellenir.
