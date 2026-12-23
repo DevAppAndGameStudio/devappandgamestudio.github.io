@@ -10,7 +10,7 @@ fatihbilgin.com.tr alan adı üzerinden Fatih Bilgin'in yazılım geliştirme uz
 - GitHub Pages üzerinden yayınlanır. Depo: `DevAppAndGameStudio/devappandgamestudio.github.io`.
 - Yayın kaynağı: `main` dalı, kök dizin. `CNAME` dosyası özel alan adını içerir. `.nojekyll` statik dosyaların doğrudan yayınlanmasını sağlar.
 - Alan adı: `fatihbilgin.com.tr`. GitHub Pages için DNS kayıtları ayrıca alan adı sağlayıcısından ayarlanır.
-- İletişim bölümünde Fatih Bilgin'in telefon numarası ve WhatsApp sohbet bağlantısı yer alır. Sayfanın sağ alt köşesindeki sabit WhatsApp butonu da aynı bağlantıyı kullanır.
+- İletişim bölümünde Fatih Bilgin'in telefon numarası ve WhatsApp sohbet bağlantısı yer alır. Sayfanın sağ alt köşesindeki sabit WhatsApp butonu da aynı bağlantıyı kullanır. GitHub profil adresi ziyaretçilere gösterilmez.
 
 ## Dosya yapısı
 
