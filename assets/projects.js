@@ -22,6 +22,7 @@ const ProjectStore = (() => {
             description: typeof project.description === "string" ? project.description : "",
             details: typeof project.details === "string" ? project.details : "",
             image: typeof project.image === "string" ? project.image : "",
+            page: typeof project.page === "string" ? project.page : "",
             tags: Array.isArray(project.tags) ? project.tags.filter(tag => typeof tag === "string" && tag.trim()) : [],
             links: Array.isArray(project.links) ? project.links.filter(link => link && typeof link.label === "string" && typeof link.url === "string" && safeUrl(link.url)) : []
         };

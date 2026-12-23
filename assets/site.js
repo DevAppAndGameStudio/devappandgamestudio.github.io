@@ -65,7 +65,7 @@ function renderProjects() {
         const card = ProjectStore.element("article", "project-card");
         const body = ProjectStore.element("div", "project-body");
         const link = ProjectStore.element("a", "project-link", "Projeyi incele ↗");
-        link.href = "uygulama/?id=" + encodeURIComponent(project.id);
+        link.href = ProjectStore.safeUrl(project.page) || "uygulama/?id=" + encodeURIComponent(project.id);
         link.setAttribute("aria-label", project.title + " projesini incele");
         body.append(
             ProjectStore.element("span", "project-category", ProjectStore.categories[project.category]),

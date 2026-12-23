@@ -9,7 +9,7 @@ fatihbilgin.com.tr alan adı üzerinden Fatih Bilgin'in yazılım geliştirme uz
 - Marka: Fatih Bilgin / `fb.`. Yazılım Geliştirme Uzmanı tanıtımı, hakkımda, hizmetler, portföy ve iletişim bölümleri bulunur.
 - Hizmetler: Web Sitesi, E-Ticaret, Mobil Uygulama / Oyun ve Kişiye Özel Yazılım Geliştirme.
 - Görsel dil: koyu gri arka plan, yeşil vurgu rengi, büyük başlıklar, FB monogramı, animasyonlu açılış ve kaydırma geçişleri. Mobil menü ve küçük ekranlara uygun kart yerleşimleri vardır. Hareket azaltma tercihi desteklenir.
-- Portföyde tüm projeler, oyunlar, uygulamalar, web ve yazılım kategori filtreleri yer alır. Henüz gerçek proje kaydı girilmedi; ilk proje yönetim panelinden eklenebilir.
+- Portföyde tüm projeler, oyunlar, uygulamalar, web ve yazılım kategori filtreleri yer alır. İlk oyun kaydı olarak SkyArc – Uçuş Simülatörü eklendi.
 - İletişim numarası: `0539 987 79 07`. Telefon bağlantısı `tel:+905399877907`, WhatsApp sohbet bağlantısı `https://wa.me/905399877907`. İletişim bölümünde WhatsApp butonu ve sağ alt köşede sabit WhatsApp butonu bulunur.
 - Kullanıcının isteğiyle GitHub profil bağlantısı ve ana sayfadaki Yönetim bağlantısı kaldırıldı. Yönetim paneli doğrudan adresinden açılır.
 
@@ -61,6 +61,7 @@ Mevcut e-posta ve FTP kayıtlarının eski sunucu üzerindeki hedefleri korunara
 | `assets/site.js` | Mobil menü, animasyonlar, proje listesi, kategori filtreleri |
 | `assets/projects.js` | Proje veri doğrulama, güvenli bağlantı, ortak görsel ve DOM yardımcıları |
 | `uygulama/index.json` | Proje kayıtlarının merkezi veri dosyası |
+| `uygulama/skyarc/` | SkyArc oyununun bağımsız tanıtım sitesi, çok dilli gizlilik politikası ve görselleri |
 | `oyun/` | Oyunlara ait dosyalar, görseller ve web oyunları; klasör GitHub'da `.gitkeep` ile tutuluyor |
 | `uygulama/index.html` | URL'deki id ile proje detay sayfası |
 | `assets/detail.js` | Proje detay sayfası davranışları |
@@ -78,12 +79,21 @@ Mevcut e-posta ve FTP kayıtlarının eski sunucu üzerindeki hedefleri korunara
   "description": "Kısa tanıtım",
   "details": "Detaylı tanıtım",
   "image": "uygulama/gorsel.png",
+  "page": "uygulama/ornek/",
   "tags": ["Unity", "C#"],
   "links": [{"label": "Google Play", "url": "https://play.google.com/"}]
 }
 ```
 
-Kategoriler `oyun`, `uygulama`, `web` ve `yazilim` değerleridir. Görseller `uygulama/` veya `oyun/` dizinine yüklenebilir veya HTTPS görsel adresi kullanılabilir. Oyunlar portföye `oyun` kategorisiyle yönetim panelinden eklenir. Tarayıcı oyunları ayrı alt dizinler halinde `oyun/` altında saklanabilir. Detay adresi `/uygulama/?id=benzersiz-kimlik` biçimindedir. İlk yayın boş proje listesiyle yapılır, gerçek projeler yönetim panelinden girilir.
+Kategoriler `oyun`, `uygulama`, `web` ve `yazilim` değerleridir. Görseller `uygulama/` veya `oyun/` dizinine yüklenebilir veya HTTPS görsel adresi kullanılabilir. Oyunlar portföye `oyun` kategorisiyle yönetim panelinden eklenir. Tarayıcı oyunları ayrı alt dizinler halinde `oyun/` altında saklanabilir. İsteğe bağlı `page` alanı doldurulursa portföy kartı doğrudan özel tanıtım sayfasını açar; diğer projeler `/uygulama/?id=benzersiz-kimlik` biçimindeki ortak detay sayfasını kullanır.
+
+### SkyArc
+
+SkyArc oyununun `ucak` projesindeki `website/` klasörü 24 Aralık 2026'da `uygulama/skyarc/` altına kopyalandı. Tanıtım sayfası, çok dilli `gizlilik.html`, stil dosyası ve tüm oyun görselleri birlikte tutulur. Ana portföyde `skyarc` kimliğiyle Oyunlar kategorisinde görünür ve oyun kartı `uygulama/skyarc/` adresini açar.
+
+- Tanıtım: `https://fatihbilgin.com.tr/uygulama/skyarc/`
+- Gizlilik politikası: `https://fatihbilgin.com.tr/uygulama/skyarc/gizlilik.html`
+- App Store ve Google Play bağlantıları, kaynak SkyArc tanıtım sayfasından alındı.
 
 ## Yönetim
 
@@ -106,7 +116,7 @@ Tarayıcıda `http://localhost:8000` adresini aç. Proje verileri fetch ile yük
 
 ## Sonraki çalışmalar
 
-- Gerçek uygulama ve oyun kayıtlarını ekle.
+- SkyArc dışındaki gerçek uygulama ve oyun kayıtlarını ekle.
 - Gerçek oyun ve uygulamalara ait proje açıklamaları, kapak görselleri, mağaza bağlantıları ve varsa tarayıcı oyun dosyalarını ekle.
 - GitHub Pages'in kendi SSL sertifikasını doğrula ve geçici Cloudflare proxy kullanımından doğrudan GitHub HTTPS yayınına geç.
 - Kullanıcı `info@fatihbilgin.com.tr` adresinden e-posta gönderip almak istiyor. Ayrı e-posta barındırma hizmeti olarak Zoho Mail görüşüldü; henüz posta kutusu kurulmadı. GitHub Pages statik web barındırması sağlar, posta kutusu ayrı hizmet olmalıdır.

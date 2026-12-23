@@ -115,6 +115,7 @@ function editProject(project) {
     form.elements.description.value = project.description || "";
     form.elements.details.value = project.details || "";
     form.elements.image.value = project.image || "";
+    form.elements.page.value = project.page || "";
     form.elements.tags.value = (project.tags || []).join(", ");
     linkFields.replaceChildren();
     (project.links || []).forEach(link => addLink(link.label, link.url));
@@ -229,10 +230,11 @@ form.addEventListener("submit", async event => {
         links.push({ label, url });
     }
     const image = form.elements.image.value.trim();
+    const page = form.elements.page.value.trim();
     const title = form.elements.title.value.trim();
     const description = form.elements.description.value.trim();
-    if (!title || !description || (image && !ProjectStore.safeUrl(image))) {
-        status("project-status", "Proje adı, açıklaması ve varsa geçerli görsel adresi girin.", true);
+    if (!title || !description || (image && !ProjectStore.safeUrl(image)) || (page && !ProjectStore.safeUrl(page))) {
+        status("project-status", "Proje adı, açıklaması ve varsa geçerli görsel ve tanıtım sayfası adreslerini girin.", true);
         return;
     }
     const existing = projects.find(project => project.id === editingId);
@@ -248,6 +250,7 @@ form.addEventListener("submit", async event => {
         description,
         details: form.elements.details.value.trim(),
         image,
+        page,
         tags: form.elements.tags.value.split(",").map(tag => tag.trim()).filter(Boolean),
         links
     };

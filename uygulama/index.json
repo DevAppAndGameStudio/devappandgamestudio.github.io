@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "skyarc",
+    "title": "SkyArc – Uçuş Simülatörü",
+    "category": "oyun",
+    "description": "Uçağını seç, dört farklı bölgede 20 parkuru tamamla, halkalardan geç ve güvenli iniş yap.",
+    "details": "SkyArc, üç farklı uçakla adalar, karlı dağlar, çöl ve şehir bölgelerinde uçuş deneyimi sunan mobil simülatördür. İç ve dış kamera seçenekleri, uçuş göstergeleri, kalkış ve iniş parkurları içerir.",
+    "image": "uygulama/skyarc/assets/atlas.jpg",
+    "page": "uygulama/skyarc/",
+    "tags": [
+      "Mobil Oyun",
+      "Android",
+      "iOS"
+    ],
+    "links": [
+      {
+        "label": "Oyun sitesi",
+        "url": "https://fatihbilgin.com.tr/uygulama/skyarc/"
+      },
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/app/id6848161916"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.arlagame.planesimilator"
+      },
+      {
+        "label": "Gizlilik politikası",
+        "url": "https://fatihbilgin.com.tr/uygulama/skyarc/gizlilik.html"
+      }
+    ]
+  }
+]
