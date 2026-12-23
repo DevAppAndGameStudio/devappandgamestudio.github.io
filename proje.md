@@ -21,6 +21,7 @@ fatihbilgin.com.tr alan adı üzerinden Fatih Bilgin'in yazılım geliştirme uz
 | `assets/site.js` | Mobil menü, animasyonlar, proje listesi, kategori filtreleri |
 | `assets/projects.js` | Proje veri doğrulama, güvenli bağlantı, ortak görsel ve DOM yardımcıları |
 | `uygulama/index.json` | Proje kayıtlarının merkezi veri dosyası |
+| `oyun/` | Oyunlara ait dosyalar, görseller ve web oyunları |
 | `uygulama/index.html` | URL'deki id ile proje detay sayfası |
 | `assets/detail.js` | Proje detay sayfası davranışları |
 | `yonetim/index.html` | Proje ekleme, düzenleme ve silme yönetim paneli |
@@ -42,7 +43,7 @@ fatihbilgin.com.tr alan adı üzerinden Fatih Bilgin'in yazılım geliştirme uz
 }
 ```
 
-Kategoriler `oyun`, `uygulama`, `web` ve `yazilim` değerleridir. Görseller `uygulama/` dizinine yüklenebilir veya HTTPS görsel adresi kullanılabilir. Detay adresi `/uygulama/?id=benzersiz-kimlik` biçimindedir. İlk yayın boş proje listesiyle yapılır, gerçek projeler yönetim panelinden girilir.
+Kategoriler `oyun`, `uygulama`, `web` ve `yazilim` değerleridir. Görseller `uygulama/` veya `oyun/` dizinine yüklenebilir veya HTTPS görsel adresi kullanılabilir. Oyunlar portföye `oyun` kategorisiyle yönetim panelinden eklenir. Tarayıcı oyunları ayrı alt dizinler halinde `oyun/` altında saklanabilir. Detay adresi `/uygulama/?id=benzersiz-kimlik` biçimindedir. İlk yayın boş proje listesiyle yapılır, gerçek projeler yönetim panelinden girilir.
 
 ## Yönetim
 
