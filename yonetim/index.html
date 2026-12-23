@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#101315">
+    <title>Proje Yönetimi — Fatih Bilgin</title>
+    <link rel="icon" href="../assets/favicon.png">
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/subpage.css">
+    <script src="../assets/projects.js" defer></script>
+    <script src="../assets/admin.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><div class="container nav-inner"><a class="brand" href="../">fb<span>.</span><small>fatih bilgin</small></a><a class="text-link" href="../">← Siteye dön</a></div></header>
+    <main class="container subpage">
+        <p class="eyebrow"><span class="status-dot"></span> PORTFÖY YÖNETİMİ</p>
+        <h1 class="admin-title">Projelerini yönet<span class="accent">.</span></h1>
+        <p class="muted admin-note">Oyun, uygulama, web ve yazılım projelerini ekle, düzenle veya kaldır. Değişiklikler GitHub deposuna kaydedilir ve Pages yayını yenilendiğinde web sitende görünür.</p>
+        <section class="admin-panel admin-auth" aria-labelledby="auth-heading">
+            <h2 id="auth-heading">GitHub bağlantısı</h2>
+            <form id="auth-form">
+                <label for="token">GitHub erişim anahtarı</label>
+                <input type="password" id="token" name="token" autocomplete="off" required placeholder="GitHub personal access token">
+                <p class="field-help">Anahtarın bu deponun Contents yazma iznine sahip olması gerekir. Anahtar sadece bu sayfa açıkken bellekte tutulur.</p>
+                <div class="admin-actions"><button type="submit" class="button button-primary">Bağlan ↗</button></div>
+            </form>
+            <button type="button" id="disconnect" class="button button-secondary" hidden>Bağlantıyı kes</button>
+            <p id="auth-status" class="admin-status" role="status"></p>
+        </section>
+        <div id="admin-layout" class="admin-layout" hidden>
+            <section class="admin-panel" aria-labelledby="editor-heading">
+                <h2 id="editor-heading">Yeni proje ekle</h2>
+                <form id="project-form">
+                    <label for="title">Proje adı</label>
+                    <input id="title" name="title" required maxlength="100" placeholder="Örn. Mobil oyun">
+                    <label for="category">Kategori</label>
+                    <select id="category" name="category" required><option value="uygulama">Uygulama</option><option value="oyun">Oyun</option><option value="web">Web</option><option value="yazilim">Yazılım</option></select>
+                    <label for="description">Kısa açıklama</label>
+                    <textarea id="description" name="description" required maxlength="280" placeholder="Projeni kısaca tanıt."></textarea>
+                    <label for="details">Detaylı açıklama</label>
+                    <textarea id="details" name="details" maxlength="8000" placeholder="Özellikler, geliştirme süreci ve diğer detaylar."></textarea>
+                    <label for="image">Kapak görseli</label>
+                    <input id="image" name="image" placeholder="https://… veya uygulama/gorsel.png">
+                    <p class="field-help">HTTPS görsel adresi veya siteye önceden yüklenen göreli dosya yolu kullanabilirsin.</p>
+                    <label for="tags">Etiketler</label>
+                    <input id="tags" name="tags" placeholder="Unity, C#, Android">
+                    <label>Proje bağlantıları</label>
+                    <div id="link-fields"></div>
+                    <button class="small-button" type="button" id="add-link">+ Bağlantı ekle</button>
+                    <div class="admin-actions">
+                        <button type="submit" class="button button-primary" id="save-project">Projeyi kaydet ↗</button>
+                        <button type="button" class="button button-secondary" id="cancel-edit" hidden>Vazgeç</button>
+                    </div>
+                    <p id="project-status" class="admin-status" role="status"></p>
+                </form>
+            </section>
+            <section class="admin-panel" aria-labelledby="list-heading">
+                <h2 id="list-heading">Yayınlanan projeler</h2>
+                <div id="admin-list" class="admin-list"></div>
+                <div class="admin-actions">
+                    <button type="button" class="button button-secondary" id="refresh-projects">Listeyi yenile</button>
+                </div>
+                <p id="list-status" class="admin-status" role="status"></p>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="../">fb<span>.</span><small>fatih bilgin</small></a><span>GitHub Pages · Proje Yönetimi</span></div></footer>
+</body>
+</html>
